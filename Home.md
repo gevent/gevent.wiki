@@ -1,3 +1,1 @@
-Welcome to the gevent wiki!
-
-![travis](https://secure.travis-ci.org/SiteSupport/gevent.png)
+[![Build Status](https://secure.travis-ci.org/SiteSupport/gevent.png)](http://travis-ci.org/SiteSupport/gevent)
