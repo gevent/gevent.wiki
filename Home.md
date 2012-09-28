@@ -1,1 +1,1 @@
-[![Build Status](https://secure.travis-ci.org/SiteSupport/gevent.png)](http://travis-ci.org/SiteSupport/gevent)
+[![Build Status](https://secure.travis-ci.org/SiteSupport/gevent.png?branch=master)](http://travis-ci.org/SiteSupport/gevent)
