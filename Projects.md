@@ -81,3 +81,7 @@ If you like to be included, please mail to the [Google group](http://groups.goog
 
 http://www.stephendiehl.com/?p=309
 http://sontek.net/pycon-sprints-part-1-the-realtime-web-with-gevent
+
+# More
+
+[Dependents of gevent on SourceGraph](https://sourcegraph.com/github.com/surfly/gevent/$network/dependents)
