@@ -43,6 +43,7 @@ If you like to be included, please mail to the [Google group](http://groups.goog
 - [geventirc](https://github.com/gwik/geventirc) A simple IRC client using gevent.
 - [gevent_stomp](https://bitbucket.org/victorlin/gevent_stomp) Stomp library for gevent
 - [gevent-websocket](http://pypi.python.org/pypi/gevent-websocket/): Websocket implementation for gevent
+- [grequests](https://github.com/kennethreitz/grequests): GRequests: Asynchronous Requests
 - [nucleon.amqp](http://pythonhosted.org/nucleon.amqp/) is an AMQP 0.9.6 client that builds on gevent to offer a synchronous programming model. Greenlet-unaware AMQP libraries all seem to have a callback-based programming model that doesn't fit with the philosophy of gevent.
 - [websocket](http://bitbucket.org/denis/websocket) fork of gevent-websocket which also includes websocket client
 - [pydoozer](https://github.com/progrium/pydoozer) A Python client for Doozerd using gevent
