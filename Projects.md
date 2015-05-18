@@ -85,4 +85,4 @@ http://sontek.net/pycon-sprints-part-1-the-realtime-web-with-gevent
 
 # More
 
-[Dependents of gevent on SourceGraph](https://sourcegraph.com/github.com/surfly/gevent/$network/dependents)
+[Dependents of gevent on SourceGraph](https://sourcegraph.com/github.com/gevent/gevent/$network/dependents)
