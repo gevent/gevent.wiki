@@ -15,7 +15,7 @@ If you like to be included, please mail to the [Google group](http://groups.goog
 
 - [gunicorn](http://gunicorn.org/): HTTP/WSGI Server for UNIX designed to serve fast clients or sleepy applications.
 - [pastegevent](http://pypi.python.org/pypi/pastegevent): Run WSGI applications with PasteDeploy and gevent.
-
+- [django-ddp](https://github.com/jazzband/django-ddp): A Meteor backend written in Django, using the DDP protocol and websockets.
 
 # Applications
 
