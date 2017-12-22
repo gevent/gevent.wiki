@@ -20,6 +20,7 @@ If you like to be included, please mail to the [Google group](http://groups.goog
 # Applications
 
 - [atami](https://github.com/liris/atami) RSS/Atom feed aggregator/filter
+- [channelstream](https://github.com/AppEnlight/channelstream) Websocket/LongPolling server supporting pub/sub channels and JSON REST API for client communication.
 - [django-rpg](http://github.com/batiste/django-rpg): A simple framework to create RPG with gevent and Django.
 - [indygo](https://github.com/indygemma/indygo) pastescript template for a complete django project with pip+virtualenv, fabric, a gevent-based wsgi server and various helpers scripts.
 - [locust](http://locust.io/): An easy-to-use user load testing tool
