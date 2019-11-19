@@ -63,7 +63,6 @@ If you like to be included, please mail to the [Google group](http://groups.goog
 
 # Libraries
 
-- [locust](https://locust.io/) an open source load testing tool
 - [gevent-socketio](http://bitbucket.org/Jeffrey/gevent-socketio) socket.io backend
 - [mwlib](http://code.pediapress.com/): a library for parsing MediaWiki articles.
 - [nucleon](http://nucleon.readthedocs.org/en/latest/index.html) is a microframework for RESTful service-oriented-architecture applications.
