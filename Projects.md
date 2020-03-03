@@ -8,7 +8,7 @@ If you like to be included, please mail to the [Google group](http://groups.goog
 - [gevent-db](https://github.com/gordonc/gevent-db) database thread pool
 - [gevent-memcache](http://github.com/hjlarsson/gevent-memcache) A gevent adaption of Memcache from the Concurrence framework.
 - [gevent-MySQL](http://github.com/mthurlin/gevent-MySQL): Asynchronous mysql driver from Concurrence adapted to gevent.
-- [psycogreen](http://bitbucket.org/dvarrazzo/psycogreen/): An example how to use [psycopg2](https://www.develer.com/gitweb/pub?p=users/piro/psycopg2.git;a=shortlog;h=refs/heads/green) with gevent. See also [examples/psycopg2_pool.py](https://bitbucket.org/denis/gevent/src/tip/examples/psycopg2_pool.py).
+- [psycogreen](https://github.com/psycopg/psycogreen/): An example how to use [psycopg2](https://www.develer.com/gitweb/pub?p=users/piro/psycopg2.git;a=shortlog;h=refs/heads/green) with gevent. See also [examples/psycopg2_pool.py](https://bitbucket.org/denis/gevent/src/tip/examples/psycopg2_pool.py).
 
 
 # Web servers
